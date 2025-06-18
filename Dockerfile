@@ -19,10 +19,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN mkdir -p /app/logs
 
 # Expose the port the app runs on, not necessary (is added to nginx network in docker-compose), but nice to have in docker ps listing
-EXPOSE 5000
+# dont use this. set ports in docker-compose.yml and change port in app.py
+EXPOSE 80
 
 # Command to run the Flask application, nohup redirects output to nohup.out
-CMD nohup flask run --host=0.0.0.0 > /app/logs/flask.log 2>&1
+CMD flask run --host=0.0.0.0
 # nohup flask run --host=0.0.0.0 --cert=cert.pem --key=key.pem &
 
 # Define a volume for logs
