@@ -29,4 +29,4 @@ if __name__ == '__main__':
     from waitress import serve
     print("Now serving")
 
-    app.run(port=80) # use flask run --host=0.0.0.0 instead of setting context or url_scheme
+    app.run(port=3003) # use flask run --host=0.0.0.0 instead of setting context or url_scheme

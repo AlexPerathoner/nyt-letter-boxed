@@ -5,9 +5,11 @@ services:
     networks:
       - nginxproxymanager_default
     volumes:
-      - ./logs:/app/logs
+      - ${NYT_LOGS_DIR:-./logs}:/app/logs
     ports:
-      - 3003:80
+      - 3003:5000
+#    expose:
+#      - 5000
     restart: always
 
 networks:

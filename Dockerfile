@@ -20,7 +20,7 @@ RUN mkdir -p /app/logs
 
 # Expose the port the app runs on, not necessary (is added to nginx network in docker-compose), but nice to have in docker ps listing
 # dont use this. set ports in docker-compose.yml and change port in app.py
-EXPOSE 80
+#EXPOSE 5000
 
 # Command to run the Flask application, nohup redirects output to nohup.out
 CMD flask run --host=0.0.0.0
